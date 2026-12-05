@@ -5940,3 +5940,68 @@ https://freitasmari.substack.com/p/como-eu-vim-parar-aqui:
   icon: https://substackcdn.com/image/fetch/$s_!bPLg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F788faa42-2333-4c31-99a6-4cc135adf75c%2Ffavicon-48x48.png
   apple-touch-icon: https://substackcdn.com/image/fetch/$s_!GilN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F788faa42-2333-4c31-99a6-4cc135adf75c%2Fapple-touch-icon-1024x1024.png
   alternate: "/feed"
+https://youtu.be/mODdZWCTVyE:
+  title: Adrianne Lenker - Live at Revolution Hall
+  apple-itunes-app: app-id=544007664, app-argument=https://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&referring_app=com.apple.mobilesafari-smartbanner,
+    affiliate-data=ct=smart_app_banner_polymer&pt=9008
+  theme-color: rgba(255, 255, 255, 0.98)
+  description: Performances by Adrianne Lenker, Josefin Runsteen and Nick HakimSongs
+    by Adrianne LenkerExceptRipples by Adrianne Lenker, Buck Meek, James Krivchenia,
+    & Max ...
+  keywords: adrianne lenker, adrienne, adrian, adriane, big thief, big theif, 4ad,
+    saddle creek, berklee, abysskiss, two hands, ufof, capacity, masterpiece, songs,
+    instrumentals, music, indie, folk, rock, guitar, acoustic, chill, playlist, new
+    music, 2020, 2021, female vocals
+  og:site_name: YouTube
+  og:url: https://www.youtube.com/watch?v=mODdZWCTVyE
+  og:title: Adrianne Lenker - Live at Revolution Hall
+  og:image: https://i.ytimg.com/vi/mODdZWCTVyE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gOSg8MA8=&rs=AOn4CLBBFFREVi5-kz957u7oh7NNH7Yc2g
+  og:image:width: '1280'
+  og:image:height: '720'
+  og:description: Performances by Adrianne Lenker, Josefin Runsteen and Nick HakimSongs
+    by Adrianne LenkerExceptRipples by Adrianne Lenker, Buck Meek, James Krivchenia,
+    & Max ...
+  al:ios:app_store_id: '544007664'
+  al:ios:app_name: YouTube
+  al:ios:url: vnd.youtube://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&feature=applinks
+  al:android:url: vnd.youtube://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&feature=applinks
+  al:web:url: http://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&feature=applinks
+  og:type: video.other
+  og:video:url: https://www.youtube.com/embed/mODdZWCTVyE
+  og:video:secure_url: https://www.youtube.com/embed/mODdZWCTVyE
+  og:video:type: text/html
+  og:video:width: '1280'
+  og:video:height: '720'
+  al:android:app_name: YouTube
+  al:android:package: com.google.android.youtube
+  og:video:tag: female vocals
+  fb:app_id: '87741124305'
+  twitter:card: player
+  twitter:site: "@youtube"
+  twitter:url: https://www.youtube.com/watch?v=mODdZWCTVyE
+  twitter:title: Adrianne Lenker - Live at Revolution Hall
+  twitter:description: Performances by Adrianne Lenker, Josefin Runsteen and Nick
+    HakimSongs by Adrianne LenkerExceptRipples by Adrianne Lenker, Buck Meek, James
+    Krivchenia, & Max ...
+  twitter:image: https://i.ytimg.com/vi/mODdZWCTVyE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gOSg8MA8=&rs=AOn4CLBBFFREVi5-kz957u7oh7NNH7Yc2g
+  twitter:app:name:iphone: YouTube
+  twitter:app:id:iphone: '544007664'
+  twitter:app:name:ipad: YouTube
+  twitter:app:id:ipad: '544007664'
+  twitter:app:url:iphone: vnd.youtube://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&feature=applinks
+  twitter:app:url:ipad: vnd.youtube://www.youtube.com/watch?v=mODdZWCTVyE&feature=youtu.be&feature=applinks
+  twitter:app:name:googleplay: YouTube
+  twitter:app:id:googleplay: com.google.android.youtube
+  twitter:app:url:googleplay: https://www.youtube.com/watch?v=mODdZWCTVyE
+  twitter:player: https://www.youtube.com/embed/mODdZWCTVyE
+  twitter:player:width: '1280'
+  twitter:player:height: '720'
+  shortcut icon: https://www.youtube.com/s/desktop/f6267db2/img/favicon.ico
+  icon: https://www.youtube.com/s/desktop/f6267db2/img/favicon_144x144.png
+  stylesheet: https://www.youtube.com/s/_/ytmainappweb/_/ss/k=ytmainappweb.kevlar_base.jAKrTeTFfOk.L.X.O/am=AAAAAAAgwACAAOwJ/d=0/rs=AGKMywH41HQVqEuIKYD4BhlmcL_QfjB-sQ
+  search: https://www.youtube.com/opensearch?locale=pt_BR
+  manifest: "/manifest.webmanifest"
+  canonical: https://www.youtube.com/watch?v=mODdZWCTVyE
+  alternate: https://www.youtube.com/oembed?format=xml&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmODdZWCTVyE
+  shortlinkUrl: https://youtu.be/mODdZWCTVyE
+  image_src: https://i.ytimg.com/vi/mODdZWCTVyE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gOSg8MA8=&rs=AOn4CLBBFFREVi5-kz957u7oh7NNH7Yc2g
