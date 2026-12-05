@@ -10,6 +10,7 @@ tags:
 external_url:
   path: https://youtu.be/mODdZWCTVyE
 date: 2026-12-05 15:32 -0300
+at_uri: "at://did:plc:5anqf5uonyp67nsex6h55l6p/site.standard.document/3n3wwxmuzf527"
 ---
 Ontem de noite, depois da performance de _Dom Quixote_ na OSPA, eu fui pra casa e recebi uma amiga para a nossa já tradicional noite de Congelados & Vinhos.
 
