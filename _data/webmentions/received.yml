@@ -781,4 +781,31 @@
 "/reviews/2026/11/06/o-sentido-da-vida/": {}
 "/reviews/2026/11/22/drive-my-car/": {}
 "/reviews/2026/11/22/ao-caminhar-entrevi-lampejos-de-beleza/": {}
-"/links/2026/12/05/adrianne-lenker-live-at-revolution-hall/": {}
+"/links/2026/12/05/adrianne-lenker-live-at-revolution-hall/":
+  '2061207':
+    id: '2061207'
+    uri: https://bsky.app/profile/irrelefante.com.br/post/3n3xgatmxtj24#reposted_by_did:plc:aeaouj6eedwqmk4z3pies55n
+    source: false
+    pubdate: 2026-12-06 17:58:35.000000000 +00:00
+    raw:
+      source: https://brid.gy/repost/bluesky/did:plc:5anqf5uonyp67nsex6h55l6p/at%253A%252F%252Fdid%253Aplc%253A5anqf5uonyp67nsex6h55l6p%252Fapp.bsky.feed.post%252F3n3xgatmxtj24/did%253Aplc%253Aaeaouj6eedwqmk4z3pies55n
+      verified: true
+      verified_date: '2026-12-06T17:58:35+00:00'
+      id: 2061207
+      private: false
+      data:
+        author: &16
+          name: arthur
+          url: https://bsky.app/profile/arthr.me
+          photo: https://cdn.bsky.app/img/avatar/plain/did:plc:aeaouj6eedwqmk4z3pies55n/bafkreiaaiaaxj2mf52ztpjrhb5fwsjcltfqwq63kythpootibzxohcagoe
+        url: https://bsky.app/profile/irrelefante.com.br/post/3n3xgatmxtj24#reposted_by_did:plc:aeaouj6eedwqmk4z3pies55n
+        name:
+        content:
+        published:
+        published_ts:
+      activity:
+        type: repost
+      target: https://irrelefante.com.br/links/2026/12/05/adrianne-lenker-live-at-revolution-hall/
+    author: *16
+    type: repost
+    content: ''
