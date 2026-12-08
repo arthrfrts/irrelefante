@@ -6005,3 +6005,55 @@ https://youtu.be/mODdZWCTVyE:
   alternate: https://www.youtube.com/oembed?format=xml&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmODdZWCTVyE
   shortlinkUrl: https://youtu.be/mODdZWCTVyE
   image_src: https://i.ytimg.com/vi/mODdZWCTVyE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gOSg8MA8=&rs=AOn4CLBBFFREVi5-kz957u7oh7NNH7Yc2g
+https://music.apple.com/br/album/jamie/1871253193?i=1871253771:
+  title: "‎Jamie — Música com letra, de Perfume Genius — Apple Music"
+  charset: utf-8
+  viewport: width=device-width,initial-scale=1,interactive-widget=resizes-content
+  applicable-device: pc,mobile
+  referrer: strict-origin
+  robots: noindex
+  description: 'Ouça Jamie de Perfume Genius no Apple Music. 2026. Duração: 5:02'
+  keywords: ouvir, Jamie, Perfume Genius, música, singles, músicas, Alternativo, streaming
+    de músicas, apple music
+  al:ios:app_store_id: '1108187390'
+  al:ios:app_name: Apple Music
+  apple:content_id: '1871253771'
+  apple:title: Jamie
+  apple:description: 'Ouça Jamie de Perfume Genius no Apple Music. 2026. Duração:
+    5:02'
+  og:title: Jamie de Perfume Genius no Apple Music
+  og:description: Música · 2026 · Duração 5:02
+  og:site_name: Apple Music — versão web
+  og:url: https://music.apple.com/br/album/glory-extended/1871253193
+  og:image: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/ea/4e/dfea4e39-fd05-8a19-9a2b-2baaf3bb9cd8/191401223577.png/1200x630wp-60.jpg
+  og:image:secure_url: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/ea/4e/dfea4e39-fd05-8a19-9a2b-2baaf3bb9cd8/191401223577.png/1200x630wp-60.jpg
+  og:image:alt: Jamie de Perfume Genius no Apple Music
+  og:image:width: '1200'
+  og:image:height: '630'
+  og:image:type: image/jpg
+  og:type: music.song
+  og:locale: pt_BR
+  music:song: https://music.apple.com/br/song/jamie/1871253771
+  music:song:preview_url:secure_url: https://music.apple.com/br/song/jamie/1871253771
+  music:song:disc: '1'
+  music:song:duration: PT5M2S
+  music:song:track: '12'
+  music:album: https://music.apple.com/br/album/jamie/1871253193?i=1871253771
+  music:album:disc: '1'
+  music:album:track: '12'
+  music:musician: https://music.apple.com/br/artist/perfume-genius/374887266
+  music:release_date: '2026-02-27T00:00:00.000Z'
+  twitter:title: Jamie de Perfume Genius no Apple Music
+  twitter:description: Música · 2026 · Duração 5:02
+  twitter:site: "@AppleMusic"
+  twitter:image: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/ea/4e/dfea4e39-fd05-8a19-9a2b-2baaf3bb9cd8/191401223577.png/600x600bf-60.jpg
+  twitter:image:alt: Jamie de Perfume Genius no Apple Music
+  twitter:card: summary
+  apple-touch-icon: "/assets/favicon/favicon-180.png"
+  icon: "/assets/favicon/favicon-16.png"
+  mask-icon: "/assets/favicon/favicon.svg"
+  manifest: "/manifest.json"
+  preconnect: "//www.apple.com/wss/fonts"
+  stylesheet: "/assets/index~Cume-lhD-Y.css"
+  canonical: https://music.apple.com/br/album/glory-extended/1871253193
+  alternate: https://music.apple.com/api/oembed?url=https%3A%2F%2Fmusic.apple.com%2Fbr%2Falbum%2Fjamie%2F1871253193%3Fi%3D1871253771
