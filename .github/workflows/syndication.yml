@@ -32,7 +32,7 @@ jobs:
 
       - name: Send webmentions
         run: |
-          bundle exec jekyll build
+          bundle exec rake metadata
           bundle exec jekyll webmention
 
       - name: Commits updated cache

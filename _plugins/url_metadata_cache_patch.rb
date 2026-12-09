@@ -8,6 +8,7 @@ module URLMetadataCachePatch
     site = @context.registers[:site]
     store = (site.data["url_metadata"] ||= {})
     return store[input] if store.key?(input)
+    return nil unless fetch_enabled?(site)
 
     failures = (site.data["url_metadata_failures"] ||= {})
     failure = failures[input]
@@ -36,25 +37,69 @@ module URLMetadataCachePatch
   rescue ArgumentError, TypeError
     true
   end
+
+  def fetch_enabled?(site)
+    site.config.dig("url_metadata", "fetch") != false
+  end
 end
 
 Jekyll::URLMetadata.prepend(URLMetadataCachePatch)
 
-Jekyll::Hooks.register :site, :post_write do |site|
-  data_dir = site.in_source_dir("_data")
-  FileUtils.mkdir_p(data_dir)
+# The cache is written by `rake metadata` only, never by a plain build or
+# serve, so a build cannot feed its own file watcher.
+module URLMetadataCache
+  # Fields `_includes/link-preview.html` reads. Whatever else a page head
+  # advertises is dropped before the cache is persisted.
+  FIELDS = [
+    "title",
+    "canonical",
+    "og:title",
+    "og:url",
+    "og:image",
+    "og:site_name",
+    "article:author",
+    "article:published_time",
+    "author",
+    "icon",
+    "shortcut icon",
+    "apple-touch-icon",
+  ].freeze
 
-  {
+  FILE_NAMES = {
     "url_metadata"          => "url_metadata.yml",
     "url_metadata_failures" => "url_metadata_failures.yml",
-  }.each do |key, filename|
-    next unless site.data.key?(key)
+  }.freeze
 
-    path = File.join(data_dir, filename)
-    yaml = site.data[key].to_yaml
+  def self.dump(site)
+    data_dir = site.in_source_dir("_data")
+    FileUtils.mkdir_p(data_dir)
+
+    FILE_NAMES.each do |key, filename|
+      next unless site.data.key?(key)
+
+      payload = site.data[key]
+      payload = slim(payload) if key == "url_metadata"
+      write(File.join(data_dir, filename), payload)
+    end
+  end
+
+  def self.slim(store)
+    store.sort.to_h do |url, fields|
+      [url, fields.is_a?(Hash) ? fields.slice(*FIELDS) : fields]
+    end
+  end
+
+  def self.write(path, payload)
+    yaml = YAML.dump(payload.sort.to_h, line_width: -1)
     existing = File.exist?(path) ? File.read(path).gsub("\r\n", "\n") : nil
-    next if existing == yaml
+    return if existing == yaml
 
     File.write(path, yaml)
   end
+end
+
+Jekyll::Hooks.register :site, :post_write do |site|
+  next unless site.config.dig("url_metadata", "persist")
+
+  URLMetadataCache.dump(site)
 end
