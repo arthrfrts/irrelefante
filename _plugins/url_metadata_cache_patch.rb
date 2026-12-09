@@ -44,11 +44,17 @@ Jekyll::Hooks.register :site, :post_write do |site|
   data_dir = site.in_source_dir("_data")
   FileUtils.mkdir_p(data_dir)
 
-  if site.data.key?("url_metadata")
-    File.write(File.join(data_dir, "url_metadata.yml"), site.data["url_metadata"].to_yaml)
-  end
+  {
+    "url_metadata"          => "url_metadata.yml",
+    "url_metadata_failures" => "url_metadata_failures.yml",
+  }.each do |key, filename|
+    next unless site.data.key?(key)
 
-  if site.data.key?("url_metadata_failures")
-    File.write(File.join(data_dir, "url_metadata_failures.yml"), site.data["url_metadata_failures"].to_yaml)
+    path = File.join(data_dir, filename)
+    yaml = site.data[key].to_yaml
+    existing = File.exist?(path) ? File.read(path).gsub("\r\n", "\n") : nil
+    next if existing == yaml
+
+    File.write(path, yaml)
   end
 end
